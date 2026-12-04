@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3512,
-      "y": 0.5921,
+      "x": 0.3552,
+      "y": 0.6006,
       "uniqueID": "id-4",
       "name": "Battery Assembly",
       "topLevel": false,
@@ -2726,7 +2726,7 @@
                 {
                   "atomType": "Input",
                   "x": 0.0254,
-                  "y": 0.3385,
+                  "y": 0.1538,
                   "uniqueID": "id-2971",
                   "name": "Cable End Part",
                   "type": "geometry",
@@ -4999,8 +4999,7 @@
                   "ioValues": [
                     {
                       "name": "number of sides",
-                      "ioValue": 6,
-                      "currentEquation": "6"
+                      "ioValue": 6
                     },
                     {
                       "name": "diameter",
@@ -7405,8 +7404,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -7459,8 +7457,7 @@
                   "ioValues": [
                     {
                       "name": "diameter",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -9955,8 +9952,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -12562,7 +12558,7 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 0
+                  "ioValue": 189.99
                 },
                 {
                   "name": "Source Link",
@@ -12573,7 +12569,7 @@
               "BOMitem": {
                 "BOMitemName": "TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth",
                 "numberNeeded": 1,
-                "costUSD": 0,
+                "costUSD": 189.99,
                 "source": "https://www.amazon.com/dp/B0DZXDWJXR"
               }
             }
