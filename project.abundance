@@ -1389,8 +1389,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.35,
-          "y": 0.5,
+          "x": 0.3545,
+          "y": 0.4901,
           "uniqueID": "id-1209",
           "name": "Jumper Cables",
           "ioValues": [
@@ -1428,8 +1428,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.6,
-              "y": 0.65,
+              "x": 0.5549,
+              "y": 0.4334,
               "uniqueID": "id-1438",
               "name": "Red Jackets",
               "ioValues": [
