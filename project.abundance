@@ -126,7 +126,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 265.1
+                  "ioValue": 280
                 },
                 {
                   "name": "distY",
@@ -290,7 +290,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 265.1
+                      "ioValue": 280
                     },
                     {
                       "name": "distY",
@@ -2557,11 +2557,7 @@
               "name": "Positive Links",
               "ioValues": [
                 {
-                  "name": "Short Wire",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Long Wire",
+                  "name": "Cable End Part",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
@@ -2578,24 +2574,6 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
-                  "uniqueID": "id-2556",
-                  "name": "Short Wire",
-                  "type": "geometry",
-                  "options": []
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
-                  "uniqueID": "id-2559",
-                  "name": "Long Wire",
-                  "type": "geometry",
-                  "options": []
                 },
                 {
                   "atomType": "Rotate",
@@ -2633,7 +2611,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 411
+                      "ioValue": 425.9
                     },
                     {
                       "name": "yDist",
@@ -2657,7 +2635,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 676.1
+                      "ioValue": 705.9
                     },
                     {
                       "name": "yDist",
@@ -2689,7 +2667,7 @@
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 81.75
+                      "ioValue": 72.41
                     }
                   ]
                 },
@@ -2705,11 +2683,11 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 651.07
+                      "ioValue": 651
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 100.5
+                      "ioValue": 100
                     },
                     {
                       "name": "zDist",
@@ -2744,19 +2722,928 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.3385,
+                  "uniqueID": "id-2971",
+                  "name": "Cable End Part",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.1,
+                  "y": 0.3,
+                  "uniqueID": "id-2974",
+                  "name": "Wire 280 mm",
+                  "ioValues": [
+                    {
+                      "name": "Cable End Part",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-2976",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0254,
+                      "y": 0.1538,
+                      "uniqueID": "id-2978",
+                      "name": "Cable End Part",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.15,
+                      "y": 0.2,
+                      "uniqueID": "id-2981",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": -20
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.15,
+                      "y": 0.7,
+                      "uniqueID": "id-2987",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": 200
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.28,
+                      "y": 0.7,
+                      "uniqueID": "id-2993",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 280
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.42,
+                      "y": 0.45,
+                      "uniqueID": "id-3008",
+                      "name": "Wire_Between_Points",
+                      "ioValues": [
+                        {
+                          "name": "Start Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "End Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Stiffness",
+                          "ioValue": 0.324
+                        },
+                        {
+                          "name": "Flip Start",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Flip End",
+                          "ioValue": false
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-3000",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6,
+                          "y": 0.5,
+                          "uniqueID": "id-3001",
+                          "ioValues": [
+                            {
+                              "name": "startShape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "endShape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "stiffness",
+                              "ioValue": 0.324
+                            },
+                            {
+                              "name": "flipStart",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "flipEnd",
+                              "ioValue": false
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "/**\n * A round wire (or cable, hose, tube) routed smoothly between two round edges.\n *\n * Wire the parts in and pick a circular edge on each: on Start Shape where the\n * wire begins and on End Shape where it ends (a hole rim, the end of a pin or\n * terminal). The wire runs from the center of each circle, leaving straight\n * out along the circle's axis, and curves smoothly between them. Each end\n * leaves on the side facing the other end; Flip Start or Flip End sends it\n * out the other side. The wire is as thick as the start circle. For a wire\n * that has to go around something, chain several wires end to end.\n *\n * The centerline is a cubic Bezier curve, and the start circle is swept\n * along it.\n */\ntype V = [number, number, number];\n\nconst add = (a: V, b: V): V => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\nconst sub = (a: V, b: V): V => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\nconst mul = (a: V, k: number): V => [a[0] * k, a[1] * k, a[2] * k];\nconst dot = (a: V, b: V) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\nconst cross = (a: V, b: V): V => [\n  a[1] * b[2] - a[2] * b[1],\n  a[2] * b[0] - a[0] * b[2],\n  a[0] * b[1] - a[1] * b[0],\n];\nconst len = (a: V) => Math.sqrt(dot(a, a));\nconst vec = (p: any): V => [p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]];\n\n/** Center, axis and radius of a round edge from three points on it; null if straight. */\nfunction circleOf(edge: any): { center: V; axis: V; radius: number } | null {\n  const a = vec(edge.pointAt(0));\n  const b = vec(edge.pointAt(1 / 3));\n  const c = vec(edge.pointAt(2 / 3));\n  const ab = sub(b, a);\n  const ac = sub(c, a);\n  const n = cross(ab, ac);\n  const n2 = dot(n, n);\n  if (n2 < 1e-12 * dot(ab, ab) * dot(ac, ac)) return null; // collinear: straight edge\n  // Circumcenter of triangle abc\n  const center = add(\n    a,\n    mul(add(mul(cross(n, ab), dot(ac, ac)), mul(cross(ac, n), dot(ab, ab))), 1 / (2 * n2)),\n  );\n  return { center, axis: mul(n, 1 / Math.sqrt(n2)), radius: len(sub(a, center)) };\n}\n\n/** The circle picked on a shape input, with an error that says what to do. */\nfunction pickedCircle(shape: Assembly | undefined, label: string) {\n  const ask = `Pick a circular edge on ${label} Shape for this end of the wire (a hole rim or the end of a pin).`;\n  // An edge input with nothing wired in passes a number, not a shape.\n  if (!shape || typeof (shape as any).getSelectedEdges !== \"function\")\n    throw new Error(`Connect the part the wire ${label === \"Start\" ? \"starts\" : \"ends\"} at to ${label} Shape. ${ask}`);\n  const edges = shape.getSelectedEdges();\n  if (!edges || edges.length === 0) throw new Error(ask);\n  if (edges.length > 1) console.warn(`${label} Shape: ${edges.length} edges picked; using the first.`);\n  const circle = circleOf(edges[0]);\n  if (!circle) throw new Error(`The edge picked on ${label} Shape is straight. ${ask}`);\n  return circle;\n}\n\n/** Sweep a closed profile along a spine with OpenCascade's discrete trihedron. */\nfunction sweepDiscrete(profile: any, spine: any) {\n  const oc = replicad.getOC();\n  const builder = new oc.BRepOffsetAPI_MakePipeShell(spine.wrapped);\n  try {\n    builder.SetDiscreteMode();\n    builder.Add(profile.wrapped, false, true);\n    builder.Build();\n    builder.MakeSolid();\n    return replicad.cast(builder.Shape());\n  } finally {\n    builder.delete();\n  }\n}\n\nfunction run(\n  startShape: Assembly | undefined = undefined, // pick the circular edge the wire starts at\n  endShape: Assembly | undefined = undefined, // pick the circular edge the wire ends at\n  stiffness: number = 0.5, // how far the wire runs straight out before bending\n  flipStart: boolean = false, // leave the start circle out its other side\n  flipEnd: boolean = false, // leave the end circle out its other side\n): Assembly {\n  const stiff = Number(stiffness);\n  if (!(stiff > 0)) throw new Error(\"Stiffness must be more than 0.\");\n\n  const start = pickedCircle(startShape, \"Start\");\n  const end = pickedCircle(endShape, \"End\");\n  const p0 = start.center;\n  const p1 = end.center;\n  const gap = len(sub(p1, p0));\n  if (gap < 1e-6) throw new Error(\"The start and end circles are in the same place.\");\n\n  // A circle's axis points either way: take the side facing the other end,\n  // then let the flip toggle reverse it.\n  const outward = (axis: V, from: V, toward: V, flip: boolean): V => {\n    const d = dot(axis, sub(toward, from)) < 0 ? mul(axis, -1) : axis;\n    return flip === true ? mul(d, -1) : d;\n  };\n  const d0 = outward(start.axis, p0, p1, flipStart);\n  const d1 = outward(end.axis, p1, p0, flipEnd);\n\n  // One cubic Bezier: its control points sit out along each end's direction,\n  // a stiffness fraction of the gap away.\n  const reach = gap * stiff;\n  const spine = replicad.assembleWire([\n    replicad.makeBezierCurve([p0, add(p0, mul(d0, reach)), add(p1, mul(d1, reach)), p1]),\n  ]);\n\n  // Sweep the start circle's size, square to the start direction, along the centerline.\n  const profile = () => replicad.assembleWire([replicad.makeCircle(start.radius, p0, d0)]);\n  let wire;\n  try {\n    wire = sweepDiscrete(profile(), spine);\n  } catch (e) {\n    // The default (corrected Frenet) mode fails on these curves; Frenet works\n    // where the discrete trihedron doesn't.\n    wire = replicad.genericSweep(profile(), spine, { frenet: true });\n  }\n\n  const length = replicad.measureLength(spine);\n  console.log(`Wire: ${(start.radius * 2).toFixed(2)} diameter, ${length.toFixed(1)} long`);\n\n  return new Assembly({ geometry: wire, tags: [\"wire\"] });\n}\n",
+                          "compiledCode": "\"use strict\";\nconst add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\nconst sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\nconst mul = (a, k) => [a[0] * k, a[1] * k, a[2] * k];\nconst dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\nconst cross = (a, b) => [\n    a[1] * b[2] - a[2] * b[1],\n    a[2] * b[0] - a[0] * b[2],\n    a[0] * b[1] - a[1] * b[0],\n];\nconst len = (a) => Math.sqrt(dot(a, a));\nconst vec = (p) => [p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]];\n/** Center, axis and radius of a round edge from three points on it; null if straight. */\nfunction circleOf(edge) {\n    const a = vec(edge.pointAt(0));\n    const b = vec(edge.pointAt(1 / 3));\n    const c = vec(edge.pointAt(2 / 3));\n    const ab = sub(b, a);\n    const ac = sub(c, a);\n    const n = cross(ab, ac);\n    const n2 = dot(n, n);\n    if (n2 < 1e-12 * dot(ab, ab) * dot(ac, ac))\n        return null; // collinear: straight edge\n    // Circumcenter of triangle abc\n    const center = add(a, mul(add(mul(cross(n, ab), dot(ac, ac)), mul(cross(ac, n), dot(ab, ab))), 1 / (2 * n2)));\n    return { center, axis: mul(n, 1 / Math.sqrt(n2)), radius: len(sub(a, center)) };\n}\n/** The circle picked on a shape input, with an error that says what to do. */\nfunction pickedCircle(shape, label) {\n    const ask = `Pick a circular edge on ${label} Shape for this end of the wire (a hole rim or the end of a pin).`;\n    // An edge input with nothing wired in passes a number, not a shape.\n    if (!shape || typeof shape.getSelectedEdges !== \"function\")\n        throw new Error(`Connect the part the wire ${label === \"Start\" ? \"starts\" : \"ends\"} at to ${label} Shape. ${ask}`);\n    const edges = shape.getSelectedEdges();\n    if (!edges || edges.length === 0)\n        throw new Error(ask);\n    if (edges.length > 1)\n        console.warn(`${label} Shape: ${edges.length} edges picked; using the first.`);\n    const circle = circleOf(edges[0]);\n    if (!circle)\n        throw new Error(`The edge picked on ${label} Shape is straight. ${ask}`);\n    return circle;\n}\n/** Sweep a closed profile along a spine with OpenCascade's discrete trihedron. */\nfunction sweepDiscrete(profile, spine) {\n    const oc = replicad.getOC();\n    const builder = new oc.BRepOffsetAPI_MakePipeShell(spine.wrapped);\n    try {\n        builder.SetDiscreteMode();\n        builder.Add(profile.wrapped, false, true);\n        builder.Build();\n        builder.MakeSolid();\n        return replicad.cast(builder.Shape());\n    }\n    finally {\n        builder.delete();\n    }\n}\nfunction run(startShape = undefined, // pick the circular edge the wire starts at\nendShape = undefined, // pick the circular edge the wire ends at\nstiffness = 0.5, // how far the wire runs straight out before bending\nflipStart = false, // leave the start circle out its other side\nflipEnd = false) {\n    const stiff = Number(stiffness);\n    if (!(stiff > 0))\n        throw new Error(\"Stiffness must be more than 0.\");\n    const start = pickedCircle(startShape, \"Start\");\n    const end = pickedCircle(endShape, \"End\");\n    const p0 = start.center;\n    const p1 = end.center;\n    const gap = len(sub(p1, p0));\n    if (gap < 1e-6)\n        throw new Error(\"The start and end circles are in the same place.\");\n    // A circle's axis points either way: take the side facing the other end,\n    // then let the flip toggle reverse it.\n    const outward = (axis, from, toward, flip) => {\n        const d = dot(axis, sub(toward, from)) < 0 ? mul(axis, -1) : axis;\n        return flip === true ? mul(d, -1) : d;\n    };\n    const d0 = outward(start.axis, p0, p1, flipStart);\n    const d1 = outward(end.axis, p1, p0, flipEnd);\n    // One cubic Bezier: its control points sit out along each end's direction,\n    // a stiffness fraction of the gap away.\n    const reach = gap * stiff;\n    const spine = replicad.assembleWire([\n        replicad.makeBezierCurve([p0, add(p0, mul(d0, reach)), add(p1, mul(d1, reach)), p1]),\n    ]);\n    // Sweep the start circle's size, square to the start direction, along the centerline.\n    const profile = () => replicad.assembleWire([replicad.makeCircle(start.radius, p0, d0)]);\n    let wire;\n    try {\n        wire = sweepDiscrete(profile(), spine);\n    }\n    catch (e) {\n        // The default (corrected Frenet) mode fails on these curves; Frenet works\n        // where the discrete trihedron doesn't.\n        wire = replicad.genericSweep(profile(), spine, { frenet: true });\n    }\n    const length = replicad.measureLength(spine);\n    console.log(`Wire: ${(start.radius * 2).toFixed(2)} diameter, ${length.toFixed(1)} long`);\n    return new Assembly({ geometry: wire, tags: [\"wire\"] });\n}\n"
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.1538,
+                          "uniqueID": "id-3002",
+                          "name": "Start Shape",
+                          "type": "edgeselect",
+                          "options": [],
+                          "selectedEdgeData": {
+                            "1": [
+                              5
+                            ]
+                          }
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.2462,
+                          "uniqueID": "id-3003",
+                          "name": "End Shape",
+                          "type": "edgeselect",
+                          "options": [],
+                          "selectedEdgeData": {
+                            "1": [
+                              5
+                            ]
+                          }
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.3385,
+                          "uniqueID": "id-3004",
+                          "name": "Stiffness",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.4308,
+                          "uniqueID": "id-3005",
+                          "name": "Flip Start",
+                          "type": "boolean",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.5231,
+                          "uniqueID": "id-3006",
+                          "name": "Flip End",
+                          "type": "boolean",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.78,
+                          "y": 0.5,
+                          "uniqueID": "id-3007",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Default"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-3001",
+                          "ap2ID": "id-3007"
+                        },
+                        {
+                          "ap2Name": "startShape",
+                          "ap1ID": "id-3002",
+                          "ap2ID": "id-3001"
+                        },
+                        {
+                          "ap2Name": "endShape",
+                          "ap1ID": "id-3003",
+                          "ap2ID": "id-3001"
+                        },
+                        {
+                          "ap2Name": "stiffness",
+                          "ap1ID": "id-3004",
+                          "ap2ID": "id-3001"
+                        },
+                        {
+                          "ap2Name": "flipStart",
+                          "ap1ID": "id-3005",
+                          "ap2ID": "id-3001"
+                        },
+                        {
+                          "ap2Name": "flipEnd",
+                          "ap1ID": "id-3006",
+                          "ap2ID": "id-3001"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-3007",
+                          "ap2ID": "id-3000"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "BarbourSmith",
+                        "repoName": "Wire_Between_Points",
+                        "privateRepo": false
+                      },
+                      "unitsKey": "MM",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true,
+                      "lastReloadedFromGithubAt": 1796348640402
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.53,
+                      "y": 0.45,
+                      "uniqueID": "id-3031",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Black"
+                    },
+                    {
+                      "atomType": "Tag",
+                      "x": 0.62,
+                      "y": 0.45,
+                      "uniqueID": "id-3034",
+                      "name": "jacket",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "tags": [
+                        "jacket"
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.72,
+                      "y": 0.45,
+                      "uniqueID": "id-3037",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
+                          "currentEquation": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 0.5
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 3.995
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.amazon.com/dp/B0F9WGB8Y8",
+                          "currentEquation": "https://www.amazon.com/dp/B0F9WGB8Y8"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
+                        "numberNeeded": 0.5,
+                        "costUSD": 3.995,
+                        "source": "https://www.amazon.com/dp/B0F9WGB8Y8"
+                      }
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.84,
+                      "y": 0.45,
+                      "uniqueID": "id-3044",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-2978",
+                      "ap2ID": "id-2981"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-2978",
+                      "ap2ID": "id-2987"
+                    },
+                    {
+                      "ap2Name": "Start Shape",
+                      "ap1ID": "id-2981",
+                      "ap2ID": "id-3008"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-2981",
+                      "ap2ID": "id-3044"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-2987",
+                      "ap2ID": "id-2993"
+                    },
+                    {
+                      "ap2Name": "End Shape",
+                      "ap1ID": "id-2993",
+                      "ap2ID": "id-3008"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-2993",
+                      "ap2ID": "id-3044"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3008",
+                      "ap2ID": "id-3031"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3031",
+                      "ap2ID": "id-3034"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3034",
+                      "ap2ID": "id-3037"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-3037",
+                      "ap2ID": "id-3044"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-3044",
+                      "ap2ID": "id-2976"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.1,
+                  "y": 0.7,
+                  "uniqueID": "id-3051",
+                  "name": "Wire 182 mm",
+                  "ioValues": [
+                    {
+                      "name": "Cable End Part",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-3053",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0254,
+                      "y": 0.1538,
+                      "uniqueID": "id-3055",
+                      "name": "Cable End Part",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.15,
+                      "y": 0.2,
+                      "uniqueID": "id-3058",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": -76
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.15,
+                      "y": 0.7,
+                      "uniqueID": "id-3064",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": 256
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.28,
+                      "y": 0.7,
+                      "uniqueID": "id-3070",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 181.69
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.42,
+                      "y": 0.45,
+                      "uniqueID": "id-3085",
+                      "name": "Wire_Between_Points",
+                      "ioValues": [
+                        {
+                          "name": "Start Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "End Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Stiffness",
+                          "ioValue": 0.41
+                        },
+                        {
+                          "name": "Flip Start",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Flip End",
+                          "ioValue": false
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-3077",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6,
+                          "y": 0.5,
+                          "uniqueID": "id-3078",
+                          "ioValues": [
+                            {
+                              "name": "startShape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "endShape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "stiffness",
+                              "ioValue": 0.41
+                            },
+                            {
+                              "name": "flipStart",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "flipEnd",
+                              "ioValue": false
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "/**\n * A round wire (or cable, hose, tube) routed smoothly between two round edges.\n *\n * Wire the parts in and pick a circular edge on each: on Start Shape where the\n * wire begins and on End Shape where it ends (a hole rim, the end of a pin or\n * terminal). The wire runs from the center of each circle, leaving straight\n * out along the circle's axis, and curves smoothly between them. Each end\n * leaves on the side facing the other end; Flip Start or Flip End sends it\n * out the other side. The wire is as thick as the start circle. For a wire\n * that has to go around something, chain several wires end to end.\n *\n * The centerline is a cubic Bezier curve, and the start circle is swept\n * along it.\n */\ntype V = [number, number, number];\n\nconst add = (a: V, b: V): V => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\nconst sub = (a: V, b: V): V => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\nconst mul = (a: V, k: number): V => [a[0] * k, a[1] * k, a[2] * k];\nconst dot = (a: V, b: V) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\nconst cross = (a: V, b: V): V => [\n  a[1] * b[2] - a[2] * b[1],\n  a[2] * b[0] - a[0] * b[2],\n  a[0] * b[1] - a[1] * b[0],\n];\nconst len = (a: V) => Math.sqrt(dot(a, a));\nconst vec = (p: any): V => [p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]];\n\n/** Center, axis and radius of a round edge from three points on it; null if straight. */\nfunction circleOf(edge: any): { center: V; axis: V; radius: number } | null {\n  const a = vec(edge.pointAt(0));\n  const b = vec(edge.pointAt(1 / 3));\n  const c = vec(edge.pointAt(2 / 3));\n  const ab = sub(b, a);\n  const ac = sub(c, a);\n  const n = cross(ab, ac);\n  const n2 = dot(n, n);\n  if (n2 < 1e-12 * dot(ab, ab) * dot(ac, ac)) return null; // collinear: straight edge\n  // Circumcenter of triangle abc\n  const center = add(\n    a,\n    mul(add(mul(cross(n, ab), dot(ac, ac)), mul(cross(ac, n), dot(ab, ab))), 1 / (2 * n2)),\n  );\n  return { center, axis: mul(n, 1 / Math.sqrt(n2)), radius: len(sub(a, center)) };\n}\n\n/** The circle picked on a shape input, with an error that says what to do. */\nfunction pickedCircle(shape: Assembly | undefined, label: string) {\n  const ask = `Pick a circular edge on ${label} Shape for this end of the wire (a hole rim or the end of a pin).`;\n  // An edge input with nothing wired in passes a number, not a shape.\n  if (!shape || typeof (shape as any).getSelectedEdges !== \"function\")\n    throw new Error(`Connect the part the wire ${label === \"Start\" ? \"starts\" : \"ends\"} at to ${label} Shape. ${ask}`);\n  const edges = shape.getSelectedEdges();\n  if (!edges || edges.length === 0) throw new Error(ask);\n  if (edges.length > 1) console.warn(`${label} Shape: ${edges.length} edges picked; using the first.`);\n  const circle = circleOf(edges[0]);\n  if (!circle) throw new Error(`The edge picked on ${label} Shape is straight. ${ask}`);\n  return circle;\n}\n\n/** Sweep a closed profile along a spine with OpenCascade's discrete trihedron. */\nfunction sweepDiscrete(profile: any, spine: any) {\n  const oc = replicad.getOC();\n  const builder = new oc.BRepOffsetAPI_MakePipeShell(spine.wrapped);\n  try {\n    builder.SetDiscreteMode();\n    builder.Add(profile.wrapped, false, true);\n    builder.Build();\n    builder.MakeSolid();\n    return replicad.cast(builder.Shape());\n  } finally {\n    builder.delete();\n  }\n}\n\nfunction run(\n  startShape: Assembly | undefined = undefined, // pick the circular edge the wire starts at\n  endShape: Assembly | undefined = undefined, // pick the circular edge the wire ends at\n  stiffness: number = 0.5, // how far the wire runs straight out before bending\n  flipStart: boolean = false, // leave the start circle out its other side\n  flipEnd: boolean = false, // leave the end circle out its other side\n): Assembly {\n  const stiff = Number(stiffness);\n  if (!(stiff > 0)) throw new Error(\"Stiffness must be more than 0.\");\n\n  const start = pickedCircle(startShape, \"Start\");\n  const end = pickedCircle(endShape, \"End\");\n  const p0 = start.center;\n  const p1 = end.center;\n  const gap = len(sub(p1, p0));\n  if (gap < 1e-6) throw new Error(\"The start and end circles are in the same place.\");\n\n  // A circle's axis points either way: take the side facing the other end,\n  // then let the flip toggle reverse it.\n  const outward = (axis: V, from: V, toward: V, flip: boolean): V => {\n    const d = dot(axis, sub(toward, from)) < 0 ? mul(axis, -1) : axis;\n    return flip === true ? mul(d, -1) : d;\n  };\n  const d0 = outward(start.axis, p0, p1, flipStart);\n  const d1 = outward(end.axis, p1, p0, flipEnd);\n\n  // One cubic Bezier: its control points sit out along each end's direction,\n  // a stiffness fraction of the gap away.\n  const reach = gap * stiff;\n  const spine = replicad.assembleWire([\n    replicad.makeBezierCurve([p0, add(p0, mul(d0, reach)), add(p1, mul(d1, reach)), p1]),\n  ]);\n\n  // Sweep the start circle's size, square to the start direction, along the centerline.\n  const profile = () => replicad.assembleWire([replicad.makeCircle(start.radius, p0, d0)]);\n  let wire;\n  try {\n    wire = sweepDiscrete(profile(), spine);\n  } catch (e) {\n    // The default (corrected Frenet) mode fails on these curves; Frenet works\n    // where the discrete trihedron doesn't.\n    wire = replicad.genericSweep(profile(), spine, { frenet: true });\n  }\n\n  const length = replicad.measureLength(spine);\n  console.log(`Wire: ${(start.radius * 2).toFixed(2)} diameter, ${length.toFixed(1)} long`);\n\n  return new Assembly({ geometry: wire, tags: [\"wire\"] });\n}\n",
+                          "compiledCode": "\"use strict\";\nconst add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\nconst sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\nconst mul = (a, k) => [a[0] * k, a[1] * k, a[2] * k];\nconst dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\nconst cross = (a, b) => [\n    a[1] * b[2] - a[2] * b[1],\n    a[2] * b[0] - a[0] * b[2],\n    a[0] * b[1] - a[1] * b[0],\n];\nconst len = (a) => Math.sqrt(dot(a, a));\nconst vec = (p) => [p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]];\n/** Center, axis and radius of a round edge from three points on it; null if straight. */\nfunction circleOf(edge) {\n    const a = vec(edge.pointAt(0));\n    const b = vec(edge.pointAt(1 / 3));\n    const c = vec(edge.pointAt(2 / 3));\n    const ab = sub(b, a);\n    const ac = sub(c, a);\n    const n = cross(ab, ac);\n    const n2 = dot(n, n);\n    if (n2 < 1e-12 * dot(ab, ab) * dot(ac, ac))\n        return null; // collinear: straight edge\n    // Circumcenter of triangle abc\n    const center = add(a, mul(add(mul(cross(n, ab), dot(ac, ac)), mul(cross(ac, n), dot(ab, ab))), 1 / (2 * n2)));\n    return { center, axis: mul(n, 1 / Math.sqrt(n2)), radius: len(sub(a, center)) };\n}\n/** The circle picked on a shape input, with an error that says what to do. */\nfunction pickedCircle(shape, label) {\n    const ask = `Pick a circular edge on ${label} Shape for this end of the wire (a hole rim or the end of a pin).`;\n    // An edge input with nothing wired in passes a number, not a shape.\n    if (!shape || typeof shape.getSelectedEdges !== \"function\")\n        throw new Error(`Connect the part the wire ${label === \"Start\" ? \"starts\" : \"ends\"} at to ${label} Shape. ${ask}`);\n    const edges = shape.getSelectedEdges();\n    if (!edges || edges.length === 0)\n        throw new Error(ask);\n    if (edges.length > 1)\n        console.warn(`${label} Shape: ${edges.length} edges picked; using the first.`);\n    const circle = circleOf(edges[0]);\n    if (!circle)\n        throw new Error(`The edge picked on ${label} Shape is straight. ${ask}`);\n    return circle;\n}\n/** Sweep a closed profile along a spine with OpenCascade's discrete trihedron. */\nfunction sweepDiscrete(profile, spine) {\n    const oc = replicad.getOC();\n    const builder = new oc.BRepOffsetAPI_MakePipeShell(spine.wrapped);\n    try {\n        builder.SetDiscreteMode();\n        builder.Add(profile.wrapped, false, true);\n        builder.Build();\n        builder.MakeSolid();\n        return replicad.cast(builder.Shape());\n    }\n    finally {\n        builder.delete();\n    }\n}\nfunction run(startShape = undefined, // pick the circular edge the wire starts at\nendShape = undefined, // pick the circular edge the wire ends at\nstiffness = 0.5, // how far the wire runs straight out before bending\nflipStart = false, // leave the start circle out its other side\nflipEnd = false) {\n    const stiff = Number(stiffness);\n    if (!(stiff > 0))\n        throw new Error(\"Stiffness must be more than 0.\");\n    const start = pickedCircle(startShape, \"Start\");\n    const end = pickedCircle(endShape, \"End\");\n    const p0 = start.center;\n    const p1 = end.center;\n    const gap = len(sub(p1, p0));\n    if (gap < 1e-6)\n        throw new Error(\"The start and end circles are in the same place.\");\n    // A circle's axis points either way: take the side facing the other end,\n    // then let the flip toggle reverse it.\n    const outward = (axis, from, toward, flip) => {\n        const d = dot(axis, sub(toward, from)) < 0 ? mul(axis, -1) : axis;\n        return flip === true ? mul(d, -1) : d;\n    };\n    const d0 = outward(start.axis, p0, p1, flipStart);\n    const d1 = outward(end.axis, p1, p0, flipEnd);\n    // One cubic Bezier: its control points sit out along each end's direction,\n    // a stiffness fraction of the gap away.\n    const reach = gap * stiff;\n    const spine = replicad.assembleWire([\n        replicad.makeBezierCurve([p0, add(p0, mul(d0, reach)), add(p1, mul(d1, reach)), p1]),\n    ]);\n    // Sweep the start circle's size, square to the start direction, along the centerline.\n    const profile = () => replicad.assembleWire([replicad.makeCircle(start.radius, p0, d0)]);\n    let wire;\n    try {\n        wire = sweepDiscrete(profile(), spine);\n    }\n    catch (e) {\n        // The default (corrected Frenet) mode fails on these curves; Frenet works\n        // where the discrete trihedron doesn't.\n        wire = replicad.genericSweep(profile(), spine, { frenet: true });\n    }\n    const length = replicad.measureLength(spine);\n    console.log(`Wire: ${(start.radius * 2).toFixed(2)} diameter, ${length.toFixed(1)} long`);\n    return new Assembly({ geometry: wire, tags: [\"wire\"] });\n}\n"
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.1538,
+                          "uniqueID": "id-3079",
+                          "name": "Start Shape",
+                          "type": "edgeselect",
+                          "options": [],
+                          "selectedEdgeData": {
+                            "1": [
+                              5
+                            ]
+                          }
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.2462,
+                          "uniqueID": "id-3080",
+                          "name": "End Shape",
+                          "type": "edgeselect",
+                          "options": [],
+                          "selectedEdgeData": {
+                            "1": [
+                              5
+                            ]
+                          }
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.3385,
+                          "uniqueID": "id-3081",
+                          "name": "Stiffness",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.4308,
+                          "uniqueID": "id-3082",
+                          "name": "Flip Start",
+                          "type": "boolean",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.5231,
+                          "uniqueID": "id-3083",
+                          "name": "Flip End",
+                          "type": "boolean",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.78,
+                          "y": 0.5,
+                          "uniqueID": "id-3084",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Default"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-3078",
+                          "ap2ID": "id-3084"
+                        },
+                        {
+                          "ap2Name": "startShape",
+                          "ap1ID": "id-3079",
+                          "ap2ID": "id-3078"
+                        },
+                        {
+                          "ap2Name": "endShape",
+                          "ap1ID": "id-3080",
+                          "ap2ID": "id-3078"
+                        },
+                        {
+                          "ap2Name": "stiffness",
+                          "ap1ID": "id-3081",
+                          "ap2ID": "id-3078"
+                        },
+                        {
+                          "ap2Name": "flipStart",
+                          "ap1ID": "id-3082",
+                          "ap2ID": "id-3078"
+                        },
+                        {
+                          "ap2Name": "flipEnd",
+                          "ap1ID": "id-3083",
+                          "ap2ID": "id-3078"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-3084",
+                          "ap2ID": "id-3077"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "BarbourSmith",
+                        "repoName": "Wire_Between_Points",
+                        "privateRepo": false
+                      },
+                      "unitsKey": "MM",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true,
+                      "lastReloadedFromGithubAt": 1796348642011
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.53,
+                      "y": 0.45,
+                      "uniqueID": "id-3108",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Black"
+                    },
+                    {
+                      "atomType": "Tag",
+                      "x": 0.62,
+                      "y": 0.45,
+                      "uniqueID": "id-3111",
+                      "name": "jacket",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "tags": [
+                        "jacket"
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.72,
+                      "y": 0.45,
+                      "uniqueID": "id-3114",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
+                          "currentEquation": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 0.5
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 3.995
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.amazon.com/dp/B0F9WGB8Y8",
+                          "currentEquation": "https://www.amazon.com/dp/B0F9WGB8Y8"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
+                        "numberNeeded": 0.5,
+                        "costUSD": 3.995,
+                        "source": "https://www.amazon.com/dp/B0F9WGB8Y8"
+                      }
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.84,
+                      "y": 0.45,
+                      "uniqueID": "id-3121",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3055",
+                      "ap2ID": "id-3058"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3055",
+                      "ap2ID": "id-3064"
+                    },
+                    {
+                      "ap2Name": "Start Shape",
+                      "ap1ID": "id-3058",
+                      "ap2ID": "id-3085"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-3058",
+                      "ap2ID": "id-3121"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3064",
+                      "ap2ID": "id-3070"
+                    },
+                    {
+                      "ap2Name": "End Shape",
+                      "ap1ID": "id-3070",
+                      "ap2ID": "id-3085"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-3070",
+                      "ap2ID": "id-3121"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3085",
+                      "ap2ID": "id-3108"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3108",
+                      "ap2ID": "id-3111"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-3111",
+                      "ap2ID": "id-3114"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-3114",
+                      "ap2ID": "id-3121"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-3121",
+                      "ap2ID": "id-3053"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 }
               ],
               "allConnectors": [
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-2556",
-                  "ap2ID": "id-2580"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-2559",
-                  "ap2ID": "id-2562"
-                },
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-2562",
@@ -2791,6 +3678,26 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-2592",
                   "ap2ID": "id-2554"
+                },
+                {
+                  "ap2Name": "Cable End Part",
+                  "ap1ID": "id-2971",
+                  "ap2ID": "id-2974"
+                },
+                {
+                  "ap2Name": "Cable End Part",
+                  "ap1ID": "id-2971",
+                  "ap2ID": "id-3051"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-2974",
+                  "ap2ID": "id-2562"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-3051",
+                  "ap2ID": "id-2580"
                 }
               ],
               "fileTypeVersion": 1
@@ -2909,7 +3816,7 @@
                       "x": 0.2,
                       "y": 0.65,
                       "uniqueID": "id-2622",
-                      "name": "Wire 192 mm",
+                      "name": "Wire 198 mm",
                       "ioValues": [
                         {
                           "name": "Cable End Part",
@@ -2959,7 +3866,7 @@
                             },
                             {
                               "name": "z-axis degrees",
-                              "ioValue": -64
+                              "ioValue": -60
                             }
                           ]
                         },
@@ -2983,7 +3890,7 @@
                             },
                             {
                               "name": "z-axis degrees",
-                              "ioValue": 244
+                              "ioValue": 240
                             }
                           ]
                         },
@@ -2999,7 +3906,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 191.63
+                              "ioValue": 198.46
                             },
                             {
                               "name": "yDist",
@@ -3028,7 +3935,7 @@
                             },
                             {
                               "name": "Stiffness",
-                              "ioValue": 0.55
+                              "ioValue": 0.568
                             },
                             {
                               "name": "Flip Start",
@@ -3069,7 +3976,7 @@
                                 },
                                 {
                                   "name": "stiffness",
-                                  "ioValue": 0.55
+                                  "ioValue": 0.568
                                 },
                                 {
                                   "name": "flipStart",
@@ -3427,7 +4334,7 @@
                         },
                         {
                           "name": "z-axis degrees",
-                          "ioValue": 64.67
+                          "ioValue": 60.77
                         }
                       ]
                     },
@@ -3534,10 +4441,6 @@
                     {
                       "name": "Long Wire",
                       "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Cable End Part",
-                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ],
                   "topLevel": false,
@@ -3562,470 +4465,6 @@
                       "name": "Long Wire",
                       "type": "geometry",
                       "options": []
-                    },
-                    {
-                      "atomType": "Input",
-                      "x": 0.0254,
-                      "y": 0.2462,
-                      "uniqueID": "id-2737",
-                      "name": "Cable End Part",
-                      "type": "geometry",
-                      "options": []
-                    },
-                    {
-                      "atomType": "Molecule",
-                      "x": 0.2,
-                      "y": 0.65,
-                      "uniqueID": "id-2740",
-                      "name": "Wire 245 mm",
-                      "ioValues": [
-                        {
-                          "name": "Cable End Part",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ],
-                      "topLevel": false,
-                      "allAtoms": [
-                        {
-                          "atomType": "Output",
-                          "x": 0.98,
-                          "y": 0.5,
-                          "uniqueID": "id-2742",
-                          "ioValues": [
-                            {
-                              "name": "number or geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Input",
-                          "x": 0.0254,
-                          "y": 0.1538,
-                          "uniqueID": "id-2744",
-                          "name": "Cable End Part",
-                          "type": "geometry",
-                          "options": []
-                        },
-                        {
-                          "atomType": "Rotate",
-                          "x": 0.15,
-                          "y": 0.2,
-                          "uniqueID": "id-2747",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "x-axis degrees",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "y-axis degrees",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "z-axis degrees",
-                              "ioValue": -40
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Rotate",
-                          "x": 0.15,
-                          "y": 0.7,
-                          "uniqueID": "id-2753",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "x-axis degrees",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "y-axis degrees",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "z-axis degrees",
-                              "ioValue": 220
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Move",
-                          "x": 0.28,
-                          "y": 0.7,
-                          "uniqueID": "id-2759",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "xDist",
-                              "ioValue": 244.87
-                            },
-                            {
-                              "name": "yDist",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "zDist",
-                              "ioValue": 0
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "GitHubMolecule",
-                          "x": 0.42,
-                          "y": 0.45,
-                          "uniqueID": "id-2774",
-                          "name": "Wire_Between_Points",
-                          "ioValues": [
-                            {
-                              "name": "Start Shape",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "End Shape",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Stiffness",
-                              "ioValue": 0.499
-                            },
-                            {
-                              "name": "Flip Start",
-                              "ioValue": false
-                            },
-                            {
-                              "name": "Flip End",
-                              "ioValue": false
-                            }
-                          ],
-                          "topLevel": false,
-                          "allAtoms": [
-                            {
-                              "atomType": "Output",
-                              "x": 0.98,
-                              "y": 0.5,
-                              "uniqueID": "id-2766",
-                              "ioValues": [
-                                {
-                                  "name": "number or geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Code",
-                              "x": 0.6,
-                              "y": 0.5,
-                              "uniqueID": "id-2767",
-                              "ioValues": [
-                                {
-                                  "name": "startShape",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "endShape",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "stiffness",
-                                  "ioValue": 0.499
-                                },
-                                {
-                                  "name": "flipStart",
-                                  "ioValue": false
-                                },
-                                {
-                                  "name": "flipEnd",
-                                  "ioValue": false
-                                }
-                              ],
-                              "interpreterVersion": 1,
-                              "code": "/**\n * A round wire (or cable, hose, tube) routed smoothly between two round edges.\n *\n * Wire the parts in and pick a circular edge on each: on Start Shape where the\n * wire begins and on End Shape where it ends (a hole rim, the end of a pin or\n * terminal). The wire runs from the center of each circle, leaving straight\n * out along the circle's axis, and curves smoothly between them. Each end\n * leaves on the side facing the other end; Flip Start or Flip End sends it\n * out the other side. The wire is as thick as the start circle. For a wire\n * that has to go around something, chain several wires end to end.\n *\n * The centerline is a cubic Bezier curve, and the start circle is swept\n * along it.\n */\ntype V = [number, number, number];\n\nconst add = (a: V, b: V): V => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\nconst sub = (a: V, b: V): V => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\nconst mul = (a: V, k: number): V => [a[0] * k, a[1] * k, a[2] * k];\nconst dot = (a: V, b: V) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\nconst cross = (a: V, b: V): V => [\n  a[1] * b[2] - a[2] * b[1],\n  a[2] * b[0] - a[0] * b[2],\n  a[0] * b[1] - a[1] * b[0],\n];\nconst len = (a: V) => Math.sqrt(dot(a, a));\nconst vec = (p: any): V => [p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]];\n\n/** Center, axis and radius of a round edge from three points on it; null if straight. */\nfunction circleOf(edge: any): { center: V; axis: V; radius: number } | null {\n  const a = vec(edge.pointAt(0));\n  const b = vec(edge.pointAt(1 / 3));\n  const c = vec(edge.pointAt(2 / 3));\n  const ab = sub(b, a);\n  const ac = sub(c, a);\n  const n = cross(ab, ac);\n  const n2 = dot(n, n);\n  if (n2 < 1e-12 * dot(ab, ab) * dot(ac, ac)) return null; // collinear: straight edge\n  // Circumcenter of triangle abc\n  const center = add(\n    a,\n    mul(add(mul(cross(n, ab), dot(ac, ac)), mul(cross(ac, n), dot(ab, ab))), 1 / (2 * n2)),\n  );\n  return { center, axis: mul(n, 1 / Math.sqrt(n2)), radius: len(sub(a, center)) };\n}\n\n/** The circle picked on a shape input, with an error that says what to do. */\nfunction pickedCircle(shape: Assembly | undefined, label: string) {\n  const ask = `Pick a circular edge on ${label} Shape for this end of the wire (a hole rim or the end of a pin).`;\n  // An edge input with nothing wired in passes a number, not a shape.\n  if (!shape || typeof (shape as any).getSelectedEdges !== \"function\")\n    throw new Error(`Connect the part the wire ${label === \"Start\" ? \"starts\" : \"ends\"} at to ${label} Shape. ${ask}`);\n  const edges = shape.getSelectedEdges();\n  if (!edges || edges.length === 0) throw new Error(ask);\n  if (edges.length > 1) console.warn(`${label} Shape: ${edges.length} edges picked; using the first.`);\n  const circle = circleOf(edges[0]);\n  if (!circle) throw new Error(`The edge picked on ${label} Shape is straight. ${ask}`);\n  return circle;\n}\n\n/** Sweep a closed profile along a spine with OpenCascade's discrete trihedron. */\nfunction sweepDiscrete(profile: any, spine: any) {\n  const oc = replicad.getOC();\n  const builder = new oc.BRepOffsetAPI_MakePipeShell(spine.wrapped);\n  try {\n    builder.SetDiscreteMode();\n    builder.Add(profile.wrapped, false, true);\n    builder.Build();\n    builder.MakeSolid();\n    return replicad.cast(builder.Shape());\n  } finally {\n    builder.delete();\n  }\n}\n\nfunction run(\n  startShape: Assembly | undefined = undefined, // pick the circular edge the wire starts at\n  endShape: Assembly | undefined = undefined, // pick the circular edge the wire ends at\n  stiffness: number = 0.5, // how far the wire runs straight out before bending\n  flipStart: boolean = false, // leave the start circle out its other side\n  flipEnd: boolean = false, // leave the end circle out its other side\n): Assembly {\n  const stiff = Number(stiffness);\n  if (!(stiff > 0)) throw new Error(\"Stiffness must be more than 0.\");\n\n  const start = pickedCircle(startShape, \"Start\");\n  const end = pickedCircle(endShape, \"End\");\n  const p0 = start.center;\n  const p1 = end.center;\n  const gap = len(sub(p1, p0));\n  if (gap < 1e-6) throw new Error(\"The start and end circles are in the same place.\");\n\n  // A circle's axis points either way: take the side facing the other end,\n  // then let the flip toggle reverse it.\n  const outward = (axis: V, from: V, toward: V, flip: boolean): V => {\n    const d = dot(axis, sub(toward, from)) < 0 ? mul(axis, -1) : axis;\n    return flip === true ? mul(d, -1) : d;\n  };\n  const d0 = outward(start.axis, p0, p1, flipStart);\n  const d1 = outward(end.axis, p1, p0, flipEnd);\n\n  // One cubic Bezier: its control points sit out along each end's direction,\n  // a stiffness fraction of the gap away.\n  const reach = gap * stiff;\n  const spine = replicad.assembleWire([\n    replicad.makeBezierCurve([p0, add(p0, mul(d0, reach)), add(p1, mul(d1, reach)), p1]),\n  ]);\n\n  // Sweep the start circle's size, square to the start direction, along the centerline.\n  const profile = () => replicad.assembleWire([replicad.makeCircle(start.radius, p0, d0)]);\n  let wire;\n  try {\n    wire = sweepDiscrete(profile(), spine);\n  } catch (e) {\n    // The default (corrected Frenet) mode fails on these curves; Frenet works\n    // where the discrete trihedron doesn't.\n    wire = replicad.genericSweep(profile(), spine, { frenet: true });\n  }\n\n  const length = replicad.measureLength(spine);\n  console.log(`Wire: ${(start.radius * 2).toFixed(2)} diameter, ${length.toFixed(1)} long`);\n\n  return new Assembly({ geometry: wire, tags: [\"wire\"] });\n}\n",
-                              "compiledCode": "\"use strict\";\nconst add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];\nconst sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];\nconst mul = (a, k) => [a[0] * k, a[1] * k, a[2] * k];\nconst dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];\nconst cross = (a, b) => [\n    a[1] * b[2] - a[2] * b[1],\n    a[2] * b[0] - a[0] * b[2],\n    a[0] * b[1] - a[1] * b[0],\n];\nconst len = (a) => Math.sqrt(dot(a, a));\nconst vec = (p) => [p.x ?? p[0], p.y ?? p[1], p.z ?? p[2]];\n/** Center, axis and radius of a round edge from three points on it; null if straight. */\nfunction circleOf(edge) {\n    const a = vec(edge.pointAt(0));\n    const b = vec(edge.pointAt(1 / 3));\n    const c = vec(edge.pointAt(2 / 3));\n    const ab = sub(b, a);\n    const ac = sub(c, a);\n    const n = cross(ab, ac);\n    const n2 = dot(n, n);\n    if (n2 < 1e-12 * dot(ab, ab) * dot(ac, ac))\n        return null; // collinear: straight edge\n    // Circumcenter of triangle abc\n    const center = add(a, mul(add(mul(cross(n, ab), dot(ac, ac)), mul(cross(ac, n), dot(ab, ab))), 1 / (2 * n2)));\n    return { center, axis: mul(n, 1 / Math.sqrt(n2)), radius: len(sub(a, center)) };\n}\n/** The circle picked on a shape input, with an error that says what to do. */\nfunction pickedCircle(shape, label) {\n    const ask = `Pick a circular edge on ${label} Shape for this end of the wire (a hole rim or the end of a pin).`;\n    // An edge input with nothing wired in passes a number, not a shape.\n    if (!shape || typeof shape.getSelectedEdges !== \"function\")\n        throw new Error(`Connect the part the wire ${label === \"Start\" ? \"starts\" : \"ends\"} at to ${label} Shape. ${ask}`);\n    const edges = shape.getSelectedEdges();\n    if (!edges || edges.length === 0)\n        throw new Error(ask);\n    if (edges.length > 1)\n        console.warn(`${label} Shape: ${edges.length} edges picked; using the first.`);\n    const circle = circleOf(edges[0]);\n    if (!circle)\n        throw new Error(`The edge picked on ${label} Shape is straight. ${ask}`);\n    return circle;\n}\n/** Sweep a closed profile along a spine with OpenCascade's discrete trihedron. */\nfunction sweepDiscrete(profile, spine) {\n    const oc = replicad.getOC();\n    const builder = new oc.BRepOffsetAPI_MakePipeShell(spine.wrapped);\n    try {\n        builder.SetDiscreteMode();\n        builder.Add(profile.wrapped, false, true);\n        builder.Build();\n        builder.MakeSolid();\n        return replicad.cast(builder.Shape());\n    }\n    finally {\n        builder.delete();\n    }\n}\nfunction run(startShape = undefined, // pick the circular edge the wire starts at\nendShape = undefined, // pick the circular edge the wire ends at\nstiffness = 0.5, // how far the wire runs straight out before bending\nflipStart = false, // leave the start circle out its other side\nflipEnd = false) {\n    const stiff = Number(stiffness);\n    if (!(stiff > 0))\n        throw new Error(\"Stiffness must be more than 0.\");\n    const start = pickedCircle(startShape, \"Start\");\n    const end = pickedCircle(endShape, \"End\");\n    const p0 = start.center;\n    const p1 = end.center;\n    const gap = len(sub(p1, p0));\n    if (gap < 1e-6)\n        throw new Error(\"The start and end circles are in the same place.\");\n    // A circle's axis points either way: take the side facing the other end,\n    // then let the flip toggle reverse it.\n    const outward = (axis, from, toward, flip) => {\n        const d = dot(axis, sub(toward, from)) < 0 ? mul(axis, -1) : axis;\n        return flip === true ? mul(d, -1) : d;\n    };\n    const d0 = outward(start.axis, p0, p1, flipStart);\n    const d1 = outward(end.axis, p1, p0, flipEnd);\n    // One cubic Bezier: its control points sit out along each end's direction,\n    // a stiffness fraction of the gap away.\n    const reach = gap * stiff;\n    const spine = replicad.assembleWire([\n        replicad.makeBezierCurve([p0, add(p0, mul(d0, reach)), add(p1, mul(d1, reach)), p1]),\n    ]);\n    // Sweep the start circle's size, square to the start direction, along the centerline.\n    const profile = () => replicad.assembleWire([replicad.makeCircle(start.radius, p0, d0)]);\n    let wire;\n    try {\n        wire = sweepDiscrete(profile(), spine);\n    }\n    catch (e) {\n        // The default (corrected Frenet) mode fails on these curves; Frenet works\n        // where the discrete trihedron doesn't.\n        wire = replicad.genericSweep(profile(), spine, { frenet: true });\n    }\n    const length = replicad.measureLength(spine);\n    console.log(`Wire: ${(start.radius * 2).toFixed(2)} diameter, ${length.toFixed(1)} long`);\n    return new Assembly({ geometry: wire, tags: [\"wire\"] });\n}\n"
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0254,
-                              "y": 0.1538,
-                              "uniqueID": "id-2768",
-                              "name": "Start Shape",
-                              "type": "edgeselect",
-                              "options": [],
-                              "selectedEdgeData": {
-                                "1": [
-                                  5
-                                ]
-                              }
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0254,
-                              "y": 0.2462,
-                              "uniqueID": "id-2769",
-                              "name": "End Shape",
-                              "type": "edgeselect",
-                              "options": [],
-                              "selectedEdgeData": {
-                                "1": [
-                                  5
-                                ]
-                              }
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0254,
-                              "y": 0.3385,
-                              "uniqueID": "id-2770",
-                              "name": "Stiffness",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0254,
-                              "y": 0.4308,
-                              "uniqueID": "id-2771",
-                              "name": "Flip Start",
-                              "type": "boolean",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0254,
-                              "y": 0.5231,
-                              "uniqueID": "id-2772",
-                              "name": "Flip End",
-                              "type": "boolean",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Color",
-                              "x": 0.78,
-                              "y": 0.5,
-                              "uniqueID": "id-2773",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                }
-                              ],
-                              "selectedColor": "Default"
-                            }
-                          ],
-                          "allConnectors": [
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-2767",
-                              "ap2ID": "id-2773"
-                            },
-                            {
-                              "ap2Name": "startShape",
-                              "ap1ID": "id-2768",
-                              "ap2ID": "id-2767"
-                            },
-                            {
-                              "ap2Name": "endShape",
-                              "ap1ID": "id-2769",
-                              "ap2ID": "id-2767"
-                            },
-                            {
-                              "ap2Name": "stiffness",
-                              "ap1ID": "id-2770",
-                              "ap2ID": "id-2767"
-                            },
-                            {
-                              "ap2Name": "flipStart",
-                              "ap1ID": "id-2771",
-                              "ap2ID": "id-2767"
-                            },
-                            {
-                              "ap2Name": "flipEnd",
-                              "ap1ID": "id-2772",
-                              "ap2ID": "id-2767"
-                            },
-                            {
-                              "ap2Name": "number or geometry",
-                              "ap1ID": "id-2773",
-                              "ap2ID": "id-2766"
-                            }
-                          ],
-                          "parentRepo": {
-                            "owner": "BarbourSmith",
-                            "repoName": "Wire_Between_Points",
-                            "privateRepo": false
-                          },
-                          "unitsKey": "MM",
-                          "fileTypeVersion": 1,
-                          "scaleToProjectUnits": true,
-                          "lastReloadedFromGithubAt": 1796348268635
-                        },
-                        {
-                          "atomType": "Color",
-                          "x": 0.53,
-                          "y": 0.45,
-                          "uniqueID": "id-2797",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ],
-                          "selectedColor": "Black"
-                        },
-                        {
-                          "atomType": "Tag",
-                          "x": 0.62,
-                          "y": 0.45,
-                          "uniqueID": "id-2800",
-                          "name": "jacket",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ],
-                          "tags": [
-                            "jacket"
-                          ]
-                        },
-                        {
-                          "atomType": "Add-BOM-Tag",
-                          "x": 0.72,
-                          "y": 0.45,
-                          "uniqueID": "id-2803",
-                          "name": "Add BOM Tag",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Item Name",
-                              "ioValue": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
-                              "currentEquation": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)"
-                            },
-                            {
-                              "name": "Number Needed",
-                              "ioValue": 0.5
-                            },
-                            {
-                              "name": "Cost (USD)",
-                              "ioValue": 3.995
-                            },
-                            {
-                              "name": "Source Link",
-                              "ioValue": "https://www.amazon.com/dp/B0F9WGB8Y8",
-                              "currentEquation": "https://www.amazon.com/dp/B0F9WGB8Y8"
-                            }
-                          ],
-                          "BOMitem": {
-                            "BOMitemName": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
-                            "numberNeeded": 0.5,
-                            "costUSD": 3.995,
-                            "source": "https://www.amazon.com/dp/B0F9WGB8Y8"
-                          }
-                        },
-                        {
-                          "atomType": "Assembly",
-                          "x": 0.84,
-                          "y": 0.45,
-                          "uniqueID": "id-2810",
-                          "ioValues": [
-                            {
-                              "name": "makeDisjoint",
-                              "ioValue": false
-                            },
-                            {
-                              "name": "Shape 1",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape2",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape3",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape4",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        }
-                      ],
-                      "allConnectors": [
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-2744",
-                          "ap2ID": "id-2747"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-2744",
-                          "ap2ID": "id-2753"
-                        },
-                        {
-                          "ap2Name": "Start Shape",
-                          "ap1ID": "id-2747",
-                          "ap2ID": "id-2774"
-                        },
-                        {
-                          "ap2Name": "Shape 1",
-                          "ap1ID": "id-2747",
-                          "ap2ID": "id-2810"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-2753",
-                          "ap2ID": "id-2759"
-                        },
-                        {
-                          "ap2Name": "End Shape",
-                          "ap1ID": "id-2759",
-                          "ap2ID": "id-2774"
-                        },
-                        {
-                          "ap2Name": "Shape2",
-                          "ap1ID": "id-2759",
-                          "ap2ID": "id-2810"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-2774",
-                          "ap2ID": "id-2797"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-2797",
-                          "ap2ID": "id-2800"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-2800",
-                          "ap2ID": "id-2803"
-                        },
-                        {
-                          "ap2Name": "Shape3",
-                          "ap1ID": "id-2803",
-                          "ap2ID": "id-2810"
-                        },
-                        {
-                          "ap2Name": "number or geometry",
-                          "ap1ID": "id-2810",
-                          "ap2ID": "id-2742"
-                        }
-                      ],
-                      "fileTypeVersion": 1
                     },
                     {
                       "atomType": "Rotate",
@@ -4095,7 +4534,7 @@
                         },
                         {
                           "name": "z-axis degrees",
-                          "ioValue": 45.02
+                          "ioValue": 40.48
                         }
                       ]
                     },
@@ -4111,11 +4550,11 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 303
+                          "ioValue": 303.64
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 100
+                          "ioValue": 100.54
                         },
                         {
                           "name": "zDist",
@@ -4155,13 +4594,8 @@
                       "ap2ID": "id-2817"
                     },
                     {
-                      "ap2Name": "Cable End Part",
-                      "ap1ID": "id-2737",
-                      "ap2ID": "id-2740"
-                    },
-                    {
                       "ap2Name": "geometry",
-                      "ap1ID": "id-2740",
+                      "ap1ID": "id-2734",
                       "ap2ID": "id-2829"
                     },
                     {
@@ -4379,11 +4813,6 @@
                   "ap2ID": "id-2612"
                 },
                 {
-                  "ap2Name": "Cable End Part",
-                  "ap1ID": "id-2609",
-                  "ap2ID": "id-2730"
-                },
-                {
                   "ap2Name": "Shape 1",
                   "ap1ID": "id-2612",
                   "ap2ID": "id-2847"
@@ -4439,11 +4868,6 @@
             {
               "ap2Name": "Long Wire",
               "ap1ID": "id-1213",
-              "ap2ID": "id-2552"
-            },
-            {
-              "ap2Name": "Long Wire",
-              "ap1ID": "id-1213",
               "ap2ID": "id-2599"
             },
             {
@@ -4459,17 +4883,17 @@
             {
               "ap2Name": "Cable End Part",
               "ap1ID": "id-2377",
+              "ap2ID": "id-2552"
+            },
+            {
+              "ap2Name": "Cable End Part",
+              "ap1ID": "id-2377",
               "ap2ID": "id-2599"
             },
             {
               "ap2Name": "Short Wire",
               "ap1ID": "id-2380",
               "ap2ID": "id-2457"
-            },
-            {
-              "ap2Name": "Short Wire",
-              "ap1ID": "id-2380",
-              "ap2ID": "id-2552"
             },
             {
               "ap2Name": "Short Wire",
@@ -6040,7 +6464,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 265.1
+                      "ioValue": 280
                     },
                     {
                       "name": "distY",
@@ -6204,7 +6628,7 @@
                         },
                         {
                           "name": "distX",
-                          "ioValue": 265.1
+                          "ioValue": 280
                         },
                         {
                           "name": "distY",
@@ -6402,7 +6826,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 411
+                      "ioValue": 425.9
                     },
                     {
                       "name": "yDist",
@@ -6431,7 +6855,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 265.1
+                      "ioValue": 280
                     },
                     {
                       "name": "distY",
@@ -6595,7 +7019,7 @@
                         },
                         {
                           "name": "distX",
-                          "ioValue": 265.1
+                          "ioValue": 280
                         },
                         {
                           "name": "distY",
