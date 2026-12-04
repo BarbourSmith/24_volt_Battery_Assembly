@@ -4743,8 +4743,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2434,
-          "y": 0.7309,
+          "x": 0.2196,
+          "y": 0.3201,
           "uniqueID": "id-8",
           "name": "Battery",
           "topLevel": false,
