@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3552,
-      "y": 0.6006,
+      "x": 0.3618,
+      "y": 0.5807,
       "uniqueID": "id-4",
       "name": "Battery Assembly",
       "topLevel": false,
@@ -890,8 +890,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2639,
-          "y": 0.5042,
+          "x": 0.2606,
+          "y": 0.4816,
           "uniqueID": "id-12",
           "name": "Wire",
           "ioValues": [
@@ -1016,15 +1016,15 @@
                 },
                 {
                   "name": "Source Link",
-                  "ioValue": "https://www.amazon.com/dp/B0F9WGB8Y8",
-                  "currentEquation": "https://www.amazon.com/dp/B0F9WGB8Y8"
+                  "ioValue": "https://www.amazon.com/dp/B0F9XWB1Q4",
+                  "currentEquation": "https://www.amazon.com/dp/B0F9XWB1Q4"
                 }
               ],
               "BOMitem": {
                 "BOMitemName": "Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)",
                 "numberNeeded": 0.5,
                 "costUSD": 3.995,
-                "source": "https://www.amazon.com/dp/B0F9WGB8Y8"
+                "source": "https://www.amazon.com/dp/B0F9XWB1Q4"
               }
             },
             {
